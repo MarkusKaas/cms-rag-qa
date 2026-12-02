@@ -1,9 +1,11 @@
-anthropic>=0.40.0
-fastapi>=0.115.0
-uvicorn[standard]>=0.32.0
-python-multipart>=0.0.12
-scikit-learn>=1.5.0
-numpy>=1.24.0
-pypdf2>=3.0.0
-python-docx>=1.1.0
-python-dotenv>=1.0.0
+# Runtime dependencies. Upper bounds stop a future major release from
+# silently breaking a fresh install; bump them deliberately.
+anthropic>=0.40.0,<2.0
+fastapi>=0.115.0,<1.0
+uvicorn[standard]>=0.32.0,<1.0
+python-multipart>=0.0.12     # required by FastAPI for file uploads
+scikit-learn>=1.5.0,<2.0
+numpy>=1.24.0,<3.0
+pypdf>=4.0,<7.0              # maintained successor of the deprecated PyPDF2
+python-docx>=1.1.0,<2.0
+python-dotenv>=1.0.0,<2.0
